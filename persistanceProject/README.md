@@ -1,5 +1,8 @@
 # React + Vite
 
+credits : scrimba platform
+This was an assignment on scrimba platform. Finished this project with guidance from instructor.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
